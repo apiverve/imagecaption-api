@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Imagecaption::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg" })
+    #   response = client.execute({ image: "http://images.cocodataset.org/val2017/000000039769.jpg" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/imagecaption?utm_source=ruby&utm_medium=referral&utm_content=readme
