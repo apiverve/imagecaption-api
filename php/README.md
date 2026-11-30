@@ -27,7 +27,7 @@ use APIVerve\Imagecaption\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['image' => 'https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg']);
+$response = $client->execute(['image' => 'http://images.cocodataset.org/val2017/000000039769.jpg']);
 
 // Print the response
 print_r($response);
@@ -51,7 +51,7 @@ use APIVerve\Imagecaption\Exceptions\APIException;
 use APIVerve\Imagecaption\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['image' => 'https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg']);
+    $response = $client->execute(['image' => 'http://images.cocodataset.org/val2017/000000039769.jpg']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
