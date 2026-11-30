@@ -15,7 +15,7 @@ async function callImageCaptionAPI() {
   try {
     // Request body
     const requestBody &#x3D; {
-    &quot;image&quot;: &quot;https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg&quot;
+    &quot;image&quot;: &quot;http://images.cocodataset.org/val2017/000000039769.jpg&quot;
 };
 
     const response = await fetch(API_URL, {

@@ -84,4 +84,4 @@ components:
 security:
   - api_key: []
 sampleRequest:
-  image: https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg
+  image: http://images.cocodataset.org/val2017/000000039769.jpg

@@ -31,7 +31,7 @@ The Image Caption API provides a simple, reliable way to integrate image caption
 async function callImageCaptionAPI() {
     try {
         const requestBody = {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg"
+    "image": "http://images.cocodataset.org/val2017/000000039769.jpg"
 };
 
         const response = await fetch('https://api.apiverve.com/v1/imagecaption', {
